@@ -5,7 +5,7 @@ from pathlib import Path
 
 
 MAX_CHARS = 139
-LINE = "Five snoozes. Your running shoes asked where you were. I said traffic."
+LINE = "Five snoozes. You put me across the room so you'd have to get up. Now I'm the little spoon."
 
 
 def validate_line(line: str) -> None:
